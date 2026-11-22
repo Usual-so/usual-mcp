@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "so.usual/usual",
+  "title": "Usual",
+  "description": "Collect documents from clients: send checklists that chase on their own, see what's missing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/Usual-so/usual-mcp",
+  "repository": { "url": "https://github.com/Usual-so/usual-mcp", "source": "github" },
+  "icons": [{ "src": "https://usual.so/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.usual.so/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by an API token from Usual, Settings › Developers (Bearer usl_…)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
