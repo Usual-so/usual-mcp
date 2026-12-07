@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "so.usual/usual",
   "title": "Usual",
-  "description": "Collect documents from clients: send checklists that chase on their own, see what's missing.",
-  "version": "1.0.0",
-  "websiteUrl": "https://github.com/Usual-so/usual-mcp",
+  "description": "Document collection for US tax and CPA firms: send checklists, follow up, see what's missing.",
+  "version": "1.0.1",
+  "websiteUrl": "https://usual.so/",
   "repository": { "url": "https://github.com/Usual-so/usual-mcp", "source": "github" },
   "icons": [{ "src": "https://usual.so/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
   "remotes": [
